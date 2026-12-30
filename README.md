@@ -30,7 +30,7 @@ whose measurement it was made from (`measurer`).
 ## Format
 
 A filter in `filters` is its kind, frequency in Hz, gain in dB and Q: `P1000,-2.5,1.41`. The kinds are `P` bell, `L` low shelf, `H` high shelf and `C` low pass, whose gain is 0. `preampDb` is applied before the
-filters. `opra` is the product's name in OPRA, and `link`, where there is one, leads to the page of the preset's author.
+filters. `opra` is the product's name in OPRA, and `link`, where there is one, leads to the author's own document for the preset.
 
 `headphones.bin` is raw deflate of UTF-8 lines, with tabs between the fields and `;` between the filters:
 
